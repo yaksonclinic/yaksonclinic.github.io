@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yaksonclinic.github.io/yakson-suwon-site/sitemap.xml
+Sitemap: https://yaksonclinic.github.io/yakson-suwon-site/sitemap-pages.txt
